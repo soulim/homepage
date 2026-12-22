@@ -1,5 +1,5 @@
 {{ define "main" }}
-  <section class="row px-7 py-8">
+  <section class="row mb-12 px-7 py-8">
     {{ if .Section }}
       <header class="md:col-3">
         <h1>{{ .Parent.Title }}</h1>
@@ -9,8 +9,8 @@
     <section class="md:col-6 {{ if not .Section }}md:offset-3{{ end }}">
       <article class="prose">
         <h1>{{ .Title }}</h1>
-        <p class="lead d-flex justify-content-between mb-5">
-          <time class="text-muted">{{ .Date.Format "Jan 2, 2006" }}</time>
+        <p>
+          <time class="fg-secondary">{{ .Date.Format "Jan 2, 2006" }}</time>
         </p>
         {{ .Content }}
       </article>
@@ -31,8 +31,8 @@
           <section class="md:col-6">
             <article class="prose">
               <h1>{{ .Title }}</h1>
-              <p class="lead d-flex justify-content-between">
-                <time class="text-muted">{{ .Date.Format "Jan 2, 2006" }}</time>
+              <p>
+                <time class="fg-secondary">{{ .Date.Format "Jan 2, 2006" }}</time>
               </p>
               {{ .Summary }}
               <p>
