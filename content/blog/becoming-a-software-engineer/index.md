@@ -10,7 +10,7 @@ draft = false
 +++
 
 Recently I realized that a professional career started for me twenty years ago.
-However the journey of becoming a software engineer begins much earlier, and the first sparkle of interest wasn't created by a computer itself.
+However, the journey of becoming a software engineer begins much earlier, and the first sparkle of interest wasn't created by a computer itself.
 
 The story starts for me with a book.
 
@@ -47,7 +47,6 @@ Like every kid, I was thinking to become an astronaut who explores space, or a d
 The book showed me an amazing world, and I decided to become a part of it.
 That was 30 years ago and I *never* regretted that choice.
 Every single day I truly enjoy being a software engineer who creates things, helps people, uses his imagination to solve problems, and explores the world he discovered many years ago.
-
 
 ## Hello Ruby
 

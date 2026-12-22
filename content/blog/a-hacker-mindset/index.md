@@ -31,7 +31,7 @@ Even if better results could be achieved with another language, and the project 
 Some time ago I caught myself on these habits and decided to change them to be even more productive and achieve even better results.
 These are the lessons I've learned and the discoveries I've made.
 
-## Question initial ideas
+## Question Initial Ideas
 
 To break the bubble of standard solutions I started questioning initial ideas and challenge myself to find alternative solutions.
 Any alternative has to comply with only one rule: it must be simpler.
@@ -54,13 +54,13 @@ It isn't just fun to "play with new toys" or a good chance to find the right too
 A discovery could reveal that a plain text file could replace [Twitter][1] or [a productivity app][2].
 Of course, it isn't necessary to use every discovery, but that helps to learn what's possible.
 
-## Trust yourself
+## Trust Yourself
 
 All that being said, it doesn't mean that any initial idea is right away wrong and must be challenged, or the favorite programming language doesn't fit the task.
 Not at all.
 It's important to trust your gut feeling and experience.
 
-## Hack the planet
+## Hack the Planet
 
 All of that helps to develop what I call "a hacker mindset".
 Something that helps to go beyond the circle of standard solutions, discover new ideas and interesting people, and grow.

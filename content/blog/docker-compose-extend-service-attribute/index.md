@@ -1,19 +1,19 @@
 +++
 title = "How to DRY Docker Compose files"
 description = ""
-badge = "TIL Rating: good-to-know"
 # cover = ""
 date = 2024-10-23
 draft = false
 +++
 
-[`extends`][1] attribute in Docker Compose files allows to reuse existing service definitions for other services.
+[`extends`][1] attribute in Docker Compose files allows reusing existing service definitions for other services.
 That makes it possible to [DRY][2] Compose files.
 
 <!--more-->
 
 {{< figure caption="compose.yml" >}}
-  {{< highlight yaml >}}
+
+  ```yaml
   name: foo
 
   service:
@@ -26,7 +26,8 @@ That makes it possible to [DRY][2] Compose files.
         service: dev
           environment:
             ENV: "test"
-  {{< /highlight >}}
+  ```
+
 {{< /figure >}}
 
 In the definition above `test` service has exactly the same configuration `dev` and only redefines one environment variable.

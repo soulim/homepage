@@ -32,7 +32,7 @@ As of today, this question on StackOverflow has 4252 upvotes and the answer is u
 Does that mean Vim is hard to master? **Yes**, if you used any other editor before and try to apply the same approaches in Vim.
 **No**, if you open to discover something different from what you are used to.
 
-## Why I wanted to use Vim
+## Why I Wanted to Use Vim
 
 Like many software engineers, I was excited to try Vim after seeing colleagues and other people on the internet being insanely productive with it.
 They were able to write and navigate code with the speed and efficiency I've never had in any GUI editor and even powerful IDEs.
@@ -42,7 +42,7 @@ Of course, I wanted to be like *that* as well!
 So I went through lots of tutorials, asked many questions to colleagues... and failed to use Vim as my work tool.
 Five times.
 
-## Why my previous attempts failed
+## Why My Previous Attempts Failed
 
 The internet is full of Vim tutorials.
 There are countless videos on YouTube, blog posts, online classes, newsletters, Vim's built-in help, and still, I was consistently failing to work with text in Vim.
@@ -60,7 +60,7 @@ I wanted to be more productive, but it was almost impossible to stop using the m
 
 All that led to frustration, and I could understand why many people have "hate" relationships with Vim.
 
-## What changed last time
+## What Changed Last Time
 
 After many years of using VSCode, I've noticed a need to disable some of its functionality that's enabled by default.
 Also, it's never felt right that a text editor consumes more than a gigabyte of memory.
@@ -70,23 +70,23 @@ Speaking memory consumption, at the moment writing `nvim` process[^1] uses 11.5 
 
 This time I knew exactly what a text editor for *my* daily work should have:
 
-  * core text editing and navigation functionality,
-  * ability to be extended with plug-ins,
-  * no smart features, but full-control instead,
-  * speed and low memory footprint.
+* core text editing and navigation functionality,
+* ability to be extended with plug-ins,
+* no smart features, but full-control instead,
+* speed and low memory footprint.
 
 Vim fit these requirements, so it felt right to try it for the sixth time.
 However, I set few rules for myself:
 
-  1. Don't care about "recommended" ways, if ways you use for years work fine.
-     That means, I'm fine with using arrow keys instead of {{< kbd "k" >}}, {{< kbd "j" >}}, {{< kbd "l" >}}, {{< kbd "l" >}} and not knowing many of fast navigation keystrokes.
-  2. Learn and practice 1--2 new keystrokes at a time and only when you need them.
-     So it's impossible to be overwhelmed with exotic (for a GUI user) keystrokes and to feel embarrassed due to the inability to remember many of them at once.
-  3. Prefer single-purpose plug-ins over swiss-army knives ones.
-     That helps to stay flexible, find your workflow, and use plug-ins 100%.
-  4. Keep slowly understanding Vim.
+1. Don't care about "recommended" ways, if ways you use for years work fine.
+   That means, I'm fine with using arrow keys instead of {{< kbd "k" >}}, {{< kbd "j" >}}, {{< kbd "l" >}}, {{< kbd "l" >}} and not knowing many of fast navigation keystrokes.
+2. Learn and practice 1--2 new keystrokes at a time and only when you need them.
+   So it's impossible to be overwhelmed with exotic (for a GUI user) keystrokes and to feel embarrassed due to the inability to remember many of them at once.
+3. Prefer single-purpose plug-ins over swiss-army knives ones.
+   That helps to stay flexible, find your workflow, and use plug-ins 100%.
+4. Keep slowly understanding Vim.
 
-## Lessons learned
+## Lessons Learned
 
 When it's about a text editor, the list of possible options to choose from is huge ([VSCode][2], [Atom][3], [Sublime Text][4], [Vim][5] and [NeoVim][6], [Emacs][7], [Chocolat][8], [micro][9] and many others).
 To pick one, it's better to know what you need from it.
@@ -102,7 +102,6 @@ Happy writing!
 {{< kbd ":wq" >}}
 
 [^1]: I use [NeoVim][6].
-
 
 [1]: https://stackoverflow.com/questions/11828270/how-do-i-exit-the-vim-editor
 [2]: https://code.visualstudio.com/

@@ -1,15 +1,12 @@
 +++
 title = "How to list Ruby gems in the bundle"
 description = ""
-badge = "TIL Rating: good-to-know"
 # cover = ""
 date = 2024-10-22
 draft = false
 +++
 
 Bundler, a Ruby package manager, provides two options to list gems in the bundle.
-
-<!--more-->
 
 - [`bundle show`][1]
 - [`bundle list`][2]
@@ -19,10 +16,12 @@ As well as they output the list of paths of all gems, when executed with the `--
 
 The difference between two commands becomes visible when other options are provided.
 
+<!--more-->
+
 - `bundle list` can print the list with additional group filters applied.
 - `bundle show` is suitable to get the path of only one gem in the bundle.
 
-## Interesting story
+## Interesting Story
 
 Wondering why two different commands would print very similar output, I decided to look into their source code.
 That lead to a [an interesting discovery][3].
@@ -41,7 +40,6 @@ Lesson: if two commands produce similar output, it would be confusing not just w
 ## Credits
 
 Thank you [Pablo Vicente][4] for showing me `bundle show`.
-
 
 [1]: https://bundler.io/v2.5/man/bundle-show.1.html
 [2]: https://bundler.io/v2.5/man/bundle-list.1.html

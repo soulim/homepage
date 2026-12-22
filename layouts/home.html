@@ -1,78 +1,36 @@
 {{ define "main" }}
-  <section class="container col-md-6 py-5">
-    <header>
-      <h1 class="display-1 pb-2">{{ .Title }}</h1>
-    </header>
-    <div class="lead">{{ .Content }}</div>
-  </section>
-  {{ with .Site.GetPage "/til" }}
-    <div class="bg-light">
-      <section class="container col-md-6 py-5">
-        <header class="pb-5">
-          <h2>Today I Learned</h2>
-        </header>
-        {{ range first 1 .Pages.ByDate.Reverse }}
-          <article>
-            <header>
-              <h3>
-                <a href="{{ .RelPermalink }}" title="Read '{{ .Title }}'" rel="bookmark">{{ .Title }}</a>
-              </h3>
-              <p>
-                <time class="text-muted">{{ .Date.Format "Jan 2, 2006" }}</time>
-              </p>
-            </header>
-            {{ .Summary }}
-          </article>
-        {{ end }}
-      </section>
-    </div>
-  {{ end }}
-  {{ with .Site.GetPage "/blog" }}
-    <section class="container col-md-6 py-5">
-      <header class="pb-2 border-bottom">
-        <h2>Recent blog posts</h2>
+  <section class="row px-7 py-8">
+    <section class="md:col-6">
+      <header class="pb-8">
+        <h1>{{ .Title }}</h1>
       </header>
+      {{ .Content }}
+    </section>
+    <section class="md:col-6">
+      <header>
+        <h1>Blog</h1>
+      </header>
+      {{ with .Site.GetPage "/blog" }}
       {{ range first 2 .Pages.ByDate.Reverse }}
-        <article class="my-5">
-          <header>
-            <h4>
-              <a href="{{ .RelPermalink }}" title="Read '{{ .Title }}'" rel="bookmark">{{ .Title }}</a>
-            </h4>
-            <p>
-              <time class="text-muted">{{ .Date.Format "Jan 2, 2006" }}</time>
-            </p>
-          </header>
+        <article>
+          <h3>
+            <a href="{{ .RelPermalink }}" title="Read '{{ .Title }}'" rel="bookmark">{{ .Title }}</a>
+          </h3>
+          <p>
+            <time class="text-muted">{{ .Date.Format "Jan 2, 2006" }}</time>
+          </p>
           {{ .Summary }}
         </article>
       {{ end }}
+      {{ end }}
     </section>
-  {{ end }}
-  <div class="bg-light">
-    <section class="container col-md-6 py-5">
-      <div class="row align-items-center">
-        <div class="col-md-2">
-          {{ $image := resources.Get "images/codeandbeyond@800x800.png" | resources.Fingerprint "sha512" -}}
-          <a href="https://codeandbeyond.rocks/"><img src="{{ $image.RelPermalink }}" class="d-block mx-auto rounded img-fluid mb-3" alt="Code && Beyond" loading="lazy" /></a>
-        </div>
-        <div class="col-md-9 offset-md-1">
-          <h2>Code && Beyond</h2>
-          <p>
-            A discontinued podcast with my friend Pablo and me, two software engineers with more than 35 years of professional experience combined.
-            We talked about creativity, productivity, problem solving, tools, culture, and anything beyond, but still related to the daily life of a software developer.
-          </p>
-          <p>
-            Give it a listen at <a href="https://codeandbeyond.rocks/">codeandbeyond.rocks</a> or in your favorite podcast player.
-          </p>
-        </div>
-      </div>
-    </section>
-  </div>
-  <section class="container col-md-6 py-5">
-    <header class="pb-2 border-bottom">
-      <h2>Contact options</h2>
+  </section>
+  <section class="row px-7 py-8">
+    <header>
+      <h2>Contacts</h2>
     </header>
-    <div class="row my-5">
-      <div class="col-md-4 d-flex">
+    <section class="row">
+      <div class="md:col-4 d-flex">
         <svg xmlns="http://www.w3.org/2000/svg" width="1.75em" height="1.75em" fill="currentColor"
           class="bi bi-github text-muted flex-shrink-0 me-3" viewBox="0 0 16 16">
           <path
@@ -85,7 +43,7 @@
           </p>
         </div>
       </div>
-      <div class="col-md-4 d-flex">
+      <div class="md:col-4 d-flex">
         <svg xmlns="http://www.w3.org/2000/svg" width="1.75em" height="1.75em" fill="currentColor"
           class="bi bi-linkedin text-muted flex-shrink-0 me-3" viewBox="0 0 16 16">
           <path
@@ -98,7 +56,7 @@
           </p>
         </div>
       </div>
-      <div class="col-md-4 d-flex">
+      <div class="md:col-4 d-flex">
         <svg xmlns="http://www.w3.org/2000/svg" width="1.75em" height="1.75em" fill="currentColor"
           class="bi bi-envelope text-muted flex-shrink-0 me-3" viewBox="0 0 16 16">
           <path
@@ -111,6 +69,6 @@
           </p>
         </div>
       </div>
-    </div>
+    </section>
   </section>
 {{ end }}

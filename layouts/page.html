@@ -1,40 +1,50 @@
 {{ define "main" }}
-  <section class="container col-md-6 mb-5 py-5">
-    <article>
-      <header>
-        <h1 class="pb-2 border-bottom">{{ .Title }}</h1>
+  <section class="row px-7 py-8">
+    {{ if .Section }}
+      <header class="md:col-3">
+        <h1>{{ .Parent.Title }}</h1>
+        <p>{{ .Parent.Content }}</p>
+      </header>
+    {{ end }}
+    <section class="md:col-6 {{ if not .Section }}md:offset-3{{ end }}">
+      <article class="prose">
+        <h1>{{ .Title }}</h1>
         <p class="lead d-flex justify-content-between mb-5">
           <time class="text-muted">{{ .Date.Format "Jan 2, 2006" }}</time>
-          {{ if .Params.badge }}
-            <span class="badge text-secondary-emphasis bg-secondary-subtle border border-secondary-subtle rounded-pill">{{ .Params.badge }}</span>
-          {{ end }}
         </p>
-      </header>
-      {{ .Content }}
-    </article>
+        {{ .Content }}
+      </article>
+    </section>
+    <!-- aside class="md:col-3">
+      sidebar
+    </aside -->
   </section>
 
-  {{ $readNext := or .NextInSection .PrevInSection }}
-  {{ if $readNext }}
-    {{ with $readNext }}
-      <div class="bg-light">
-        <section class="container col-md-6 py-5">
-          <header>
-            <h1 class="pb-5">Next</h1>
+  {{ if .Section }}
+    {{ $readNext := or .NextInSection .PrevInSection }}
+    {{ if $readNext }}
+      {{ with $readNext }}
+        <section class="row px-7 py-8 bg-subtle-secondary">
+          <header class="md:col-3">
+            <h1 class="">Next</h1>
           </header>
-          <article>
-            <header>
-              <h2>
-                <a href="{{ .RelPermalink }}" title="Read '{{ .Title }}'" rel="next">{{ .Title }}</a>
-              </h2>
-              <p>
+          <section class="md:col-6">
+            <article class="prose">
+              <h1>{{ .Title }}</h1>
+              <p class="lead d-flex justify-content-between">
                 <time class="text-muted">{{ .Date.Format "Jan 2, 2006" }}</time>
               </p>
-            </header>
-            {{ .Summary }}
-          </article>
+              {{ .Summary }}
+              <p>
+                <a href="{{ .RelPermalink }}" title="Read '{{ .Title }}'" rel="next">Read</a>
+              </p>
+            </article>
+          </section>
+          <!-- aside class="md:col-3">
+            sidebar
+          </aside-->
         </section>
-      </div>
+      {{ end }}
     {{ end }}
   {{ end }}
 {{ end }}

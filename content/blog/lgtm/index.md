@@ -17,7 +17,7 @@ A few days ago, while going through my Twitter timeline, I spotted [one tweet][1
 I was inspired to create [a Chrome extension that prints stamps on GitHub pull request overview pages][2].
 The problem didn't look very complex even if I had no idea how to write an extension.
 
-## The making of LGTM
+## The Making of LGTM
 
 I didn't have much time and didn't want to turn this tiny little project into something big.
 The main goal was (and still is) to some experience of making an extension by doing something small, but useful.
@@ -27,9 +27,9 @@ Google provides [nice documentation][3], so it doesn't take much time to underst
 The biggest challenge and the most interesting part was to decide how exactly these stamps should look on the page.
 These are options I was experimenting with:
 
-  1. Put stamps on above the reviewers block in the sidebar.
-  2. Replace existing review statuses with stamps.
-  3. Do not modify anything existing on the page and put stamps on top.
+1. Put stamps on above the reviewers block in the sidebar.
+2. Replace existing review statuses with stamps.
+3. Do not modify anything existing on the page and put stamps on top.
 
 After few experiments, I decided to go with the third option because it was the easiest one to implement and actually the closest one to the idea from the tweet.
 
@@ -46,7 +46,8 @@ That does not play nicely with Chrome extension because they are activated when 
 After some research and experimentation, I've ended up with a hack - a proxy function for `History#replaceState` method.
 
 {{< figure caption="A proxy function for History#replaceState." >}}
-  {{< highlight js >}}
+
+  ```javascript
   // The extension is activated and this script is executed
   // when the page is reloaded. However GitHub uses PJAX to
   // load and replace just part of the page, so there is no
@@ -65,14 +66,16 @@ After some research and experimentation, I've ended up with a hack - a proxy fun
           return replaceState.apply(this, arguments);
       };
   };
-  {{< /highlight >}}
+  ```
+
 {{< /figure >}}
 
 The next tricky step was to figure out where and when to add the hack.
 There is what I decided to do:
 
 {{< figure caption="Make use of the proxy function." >}}
-  {{< highlight js >}}
+
+  ```javascript
   // The extension is running in a sandbox, so
   // the `History.replaceState` proxy script must be
   // injected on the page.
@@ -80,7 +83,8 @@ There is what I decided to do:
   var parent = document.documentElement;
   script.textContent = '('+ addHistoryStateProxy +')();';
   parent.appendChild(script);
-  {{< /highlight >}}
+  ```
+
 {{< /figure >}}
 
 Once I was happy with the extension running in the local browser, it was time to release it.
@@ -93,7 +97,6 @@ The source code is open and you could find on GitHub - <https://github.com/souli
 Feel free to [rate or leave a review of the extension on the Chrome Web Store][6], report an issue or open a pull request on GitHub.
 
 Also, I would like to say one more time "Thank you!" to [David Jones][7] for the inspiration :smile:
-
 
 [1]: https://twitter.com/d_jones/status/992146407128686592
 [2]: https://chrome.google.com/webstore/detail/lgtm-looks-good-to-me/mbiaidjlljbijjfbeekcocinpfamgkcl

@@ -45,7 +45,7 @@ After watching lots of videos on YouTube and reading many pages on the internet,
 
 Kudos to everyone who makes educational resources. You rock!
 
-## Final result
+## Final Result
 
 The podcast is online and available already on [Spotify][8], [Apple Podcasts][9], [Google Podcasts][10], and other platforms.
 
@@ -59,7 +59,6 @@ If you are thinking to start a podcast, I can recommend pursuing this idea.
 You should try not because of possible opportunity to earn money or fame, but just because it's fun and will make you happy.
 
 Keep trying new things! :smile:
-
 
 [1]: https://anchor.fm/raabeundkampf
 [2]: https://www.martinfowler.com/bliki/TwoHardThings.html

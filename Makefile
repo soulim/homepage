@@ -21,8 +21,7 @@ release: | ${TMP_DIR}
 	              --minify \
 	              --printMemoryUsage \
 	              --printPathWarnings \
-	              --printUnusedTemplates \
-	&& rsync --delete --recursive --verbose $${dst_dir} pgs.sh:/homepage
+	              --printUnusedTemplates
 
 .PHONY: clean
 clean:

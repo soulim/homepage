@@ -2,3 +2,434 @@
   padding: 1.25rem 1.75rem;
   border-radius: var(--bs-border-radius) !important;
 }
+
+/* Focus ring in the theme colour, at 3:1 or better on light and dark backgrounds */
+:root {
+  --bs-primary-focus-ring: color-mix(in oklab, oklch(48% 0.13 175), white 25%);
+}
+
+/* Two equal outer columns keep the name in the true centre, however uneven the two lists are */
+.masthead {
+  display: grid;
+  grid-template: "brand brand" auto "start end" auto / auto auto;
+  justify-content: center;
+  gap: 0.25rem 1rem;
+  padding-block: 1.25rem;
+  border-block-end: 1px solid var(--bs-border-color);
+}
+
+.masthead .nav {
+  --bs-nav-gap: 1rem;
+  flex-wrap: nowrap;
+  font-size: var(--bs-font-size-sm);
+}
+
+.masthead-brand {
+  grid-area: brand;
+  justify-self: center;
+  /* The last letter carries spacing too, so shift the word back by half of it */
+  padding-inline-start: 0.26em;
+  color: var(--bs-fg-body);
+  font-size: var(--bs-font-size-lg);
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.masthead-start {
+  grid-area: start;
+  justify-self: start;
+}
+
+.masthead-end {
+  grid-area: end;
+  justify-self: end;
+}
+
+@media (width >= 768px) {
+  .masthead {
+    grid-template: "start brand end" auto / 1fr auto 1fr;
+    align-items: center;
+    justify-content: stretch;
+    padding-inline: 1.5rem;
+  }
+
+  .masthead .nav {
+    --bs-nav-gap: 1.25rem;
+    font-size: inherit;
+  }
+}
+
+/*
+  Syntax highlighting:
+
+    - catppuccin-latte (light)
+    - catppuccin-mocha (dark)
+*/
+
+/* Background */
+.bg {
+  color: light-dark(#4c4f69, #cdd6f4);
+  background-color: light-dark(#eff1f5, #1e1e2e);
+}
+/* PreWrapper */
+.chroma {
+  color: light-dark(#4c4f69, #cdd6f4);
+  background-color: light-dark(#eff1f5, #1e1e2e);
+  -webkit-text-size-adjust:none;
+}
+/* Other */
+.chroma .x {
+  color: light-dark(#4c4f69, #cdd6f4);
+}
+/* Error */
+.chroma .err {
+  color: light-dark(#d20f39, #f38ba8);
+}
+/* CodeLine */
+.chroma .cl {
+  color: light-dark(#4c4f69, #f38ba8)
+}
+/* LineLink */
+.chroma .lnlinks {
+  outline: none;
+  text-decoration: none;
+  color: inherit
+}
+/* LineTableTD */
+.chroma .lntd {
+  vertical-align: top;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+/* LineTable */
+.chroma .lntable {
+  border-spacing: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+/* LineHighlight */
+.chroma .hl {
+  background-color: light-dark(#bcc0cc, #45475a);
+}
+/* LineNumbersTable */
+.chroma .lnt {
+  white-space: pre;
+  -webkit-user-select: none;
+  user-select: none;
+  margin-right: 0.4em;
+  padding: 0 0.4em 0 0.4em;
+  color: light-dark(#8c8fa1, #7f849c);
+}
+/* LineNumbers */
+.chroma .ln {
+  white-space: pre;
+  -webkit-user-select: none;
+  user-select: none;
+  margin-right: 0.4em;
+  padding: 0 0.4em 0 0.4em;
+  color: light-dark(#8c8fa1, #7f849c);
+}
+/* Line */
+.chroma .line {
+  display: flex;
+}
+/* Keyword */
+.chroma .k {
+  color: light-dark(#8839ef, #cba6f7);
+}
+/* KeywordConstant */
+.chroma .kc {
+  color: light-dark(#fe640b, #fab387);
+}
+/* KeywordDeclaration */
+.chroma .kd {
+  color: light-dark(#d20f39, #f38ba8);
+}
+/* KeywordNamespace */
+.chroma .kn {
+  color: light-dark(#179299, #94e2d5);
+}
+/* KeywordPseudo */
+.chroma .kp {
+  color: light-dark(#8839ef, #cba6f7);
+}
+/* KeywordReserved */
+.chroma .kr {
+  color: light-dark(#8839ef, #cba6f7);
+}
+/* KeywordType */
+.chroma .kt {
+  color: light-dark(#d20f39, #f38ba8);
+}
+/* NameAttribute */
+.chroma .na {
+  color: light-dark(#1e66f5, #89b4fa);
+}
+/* NameClass */
+.chroma .nc {
+  color: light-dark(#df8e1d, #f9e2af);
+}
+/* NameConstant */
+.chroma .no {
+  color: light-dark(#df8e1d, #f9e2af);
+}
+/* NameDecorator */
+.chroma .nd {
+  color: light-dark(#1e66f5, #89b4fa);
+  font-weight:bold;
+}
+/* NameEntity */
+.chroma .ni {
+  color: light-dark(#179299, #94e2d5);
+}
+/* NameException */
+.chroma .ne {
+  color: light-dark(#fe640b, #fab387);
+}
+/* NameLabel */
+.chroma .nl {
+  color: light-dark(#04a5e5, #89dceb);
+}
+/* NameNamespace */
+.chroma .nn {
+  color: light-dark(#fe640b, #fab387);
+}
+/* NameOther */
+.chroma .nx {
+  color: light-dark(#4c4f69, #cdd6f4);
+}
+/* NameProperty */
+.chroma .py {
+  color: light-dark(#fe640b, #fab387);
+}
+/* NameTag */
+.chroma .nt {
+  color: light-dark(#8839ef, #cba6f7);
+}
+/* NameBuiltin */
+.chroma .nb {
+  color: light-dark(#04a5e5, #89dceb);
+}
+/* NameBuiltinPseudo */
+.chroma .bp {
+  color: light-dark(#04a5e5, #89dceb);
+}
+/* NameVariable */
+.chroma .nv {
+  color: light-dark(#dc8a78, #f5e0dc);
+}
+/* NameVariableClass */
+.chroma .vc {
+  color: light-dark(#dc8a78, #f5e0dc);
+}
+/* NameVariableGlobal */
+.chroma .vg {
+  color: light-dark(#dc8a78, #f5e0dc);
+}
+/* NameVariableInstance */
+.chroma .vi {
+  color: light-dark(#dc8a78, #f5e0dc);
+}
+/* NameVariableMagic */
+.chroma .vm {
+  color: light-dark(#dc8a78, #f5e0dc);
+}
+/* NameFunction */
+.chroma .nf {
+  color: light-dark(#1e66f5, #89b4fa);
+}
+/* NameFunctionMagic */
+.chroma .fm {
+  color: light-dark(#1e66f5, #89b4fa);
+}
+/* LiteralDate */
+.chroma .ld {
+  color: light-dark(#4c4f69, #cdd6f4);
+}
+/* LiteralString */
+.chroma .s {
+  color: light-dark(#40a02b, #a6e3a1);
+}
+/* LiteralStringAffix */
+.chroma .sa {
+  color: light-dark(#d20f39, #f38ba8);
+}
+/* LiteralStringBacktick */
+.chroma .sb {
+  color: light-dark(#40a02b, #a6e3a1);
+}
+/* LiteralStringChar */
+.chroma .sc {
+  color: light-dark(#40a02b, #a6e3a1);
+}
+/* LiteralStringDelimiter */
+.chroma .dl {
+  color: light-dark(#1e66f5, #89b4fa);
+}
+/* LiteralStringDoc */
+.chroma .sd {
+  color: light-dark(#9ca0b0, #6c7086);
+}
+/* LiteralStringDouble */
+.chroma .s2 {
+  color: light-dark(#40a02b, #a6e3a1);
+}
+/* LiteralStringEscape */
+.chroma .se {
+  color: light-dark(#1e66f5, #89b4fa);
+}
+/* LiteralStringHeredoc */
+.chroma .sh {
+  color: light-dark(#9ca0b0, #6c7086);
+}
+/* LiteralStringInterpol */
+.chroma .si {
+  color: light-dark(#40a02b, #a6e3a1);
+}
+/* LiteralStringOther */
+.chroma .sx {
+  color: light-dark(#40a02b, #a6e3a1);
+}
+/* LiteralStringRegex */
+.chroma .sr {
+  color: light-dark(#179299, #94e2d5);
+}
+/* LiteralStringSingle */
+.chroma .s1 {
+  color: light-dark(#40a02b, #a6e3a1);
+}
+/* LiteralStringSymbol */
+.chroma .ss {
+  color: light-dark(#40a02b, #a6e3a1);
+}
+/* LiteralNumber */
+.chroma .m {
+  color: light-dark(#fe640b, #fab387);
+}
+/* LiteralNumberBin */
+.chroma .mb {
+  color: light-dark(#fe640b, #fab387);
+}
+/* LiteralNumberFloat */
+.chroma .mf {
+  color: light-dark(#fe640b, #fab387);
+}
+/* LiteralNumberHex */
+.chroma .mh {
+  color: light-dark(#fe640b, #fab387);
+}
+/* LiteralNumberInteger */
+.chroma .mi {
+  color: light-dark(#fe640b, #fab387);
+}
+/* LiteralNumberIntegerLong */
+.chroma .il {
+  color: light-dark(#fe640b, #fab387);
+}
+/* LiteralNumberOct */
+.chroma .mo {
+  color: light-dark(#fe640b, #fab387);
+}
+/* Operator */
+.chroma .o {
+  color: light-dark(#04a5e5, #89dceb);
+  font-weight: bold;
+}
+/* OperatorWord */
+.chroma .ow {
+  color: light-dark(#04a5e5, #89dceb);
+  font-weight: bold
+}
+/* OperatorReserved */
+.chroma .or {
+  color: light-dark(#04a5e5, #89dceb);
+  font-weight: bold
+}
+/* Comment */
+.chroma .c {
+  color: light-dark(#9ca0b0, #6c7086);
+  font-style: italic;
+}
+/* CommentHashbang */
+.chroma .ch {
+  color: light-dark(#acb0be, #6c7086);
+  font-style: italic;
+}
+/* CommentMultiline */
+.chroma .cm {
+  color:light-dark(#9ca0b0, #6c7086);
+  font-style: italic;
+}
+/* CommentSingle */
+.chroma .c1 {
+  color: light-dark(#9ca0b0, #6c7086);
+  font-style: italic;
+}
+/* CommentSpecial */
+.chroma .cs {
+  color: light-dark(#9ca0b0, #6c7086);
+  font-style: italic;
+}
+/* CommentPreproc */
+.chroma .cp {
+  color: light-dark(#9ca0b0, #6c7086);
+  font-style: italic;
+}
+/* CommentPreprocFile */
+.chroma .cpf {
+  color: light-dark(#9ca0b0, #6c7086);
+  font-weight: bold;
+  font-style: italic;
+}
+/* GenericDeleted */
+.chroma .gd {
+  color: light-dark(#d20f39, #f38ba8);
+  background-color: light-dark(#ccd0da, );
+}
+/* GenericEmph */
+.chroma .ge {
+  font-style: italic;
+}
+/* GenericError */
+.chroma .gr {
+  color: light-dark(#d20f39, #f38ba8);
+}
+/* GenericHeading */
+.chroma .gh {
+  color: light-dark(#fe640b, #fab387);
+  font-weight: bold;
+}
+/* GenericInserted */
+.chroma .gi {
+  color: light-dark(#40a02b, );
+  background-color: light-dark(#ccd0da, #a6e3a1);
+}
+/* GenericOutput */
+.chroma .go {
+  color: light-dark(#4c4f69, #cdd6f4);
+}
+/* GenericPrompt */
+.chroma .gp {
+  color: light-dark(#4c4f69, #cdd6f4);
+}
+/* GenericStrong */
+.chroma .gs {
+  font-weight: bold;
+}
+/* GenericSubheading */
+.chroma .gu {
+  color: light-dark(#fe640b, #fab387);
+  font-weight: bold;
+}
+/* GenericTraceback */
+.chroma .gt {
+  color: light-dark(#d20f39, #f38ba8);
+}
+/* GenericUnderline */
+.chroma .gl {
+  text-decoration: underline;
+}

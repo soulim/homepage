@@ -28,7 +28,7 @@ The third-party app was supposed to make the initial request to one of our API e
 Everything is deployed and waiting for that initial request.
 Click a button in the third-party app.
 A couple of messages between our internal apps.
-And 2-3 seconds later the third party receives a call back from our system.
+And 2-3 seconds later the third party receives a callback from our system.
 EVERYTHING WORKS!
 
 It's exciting to see how everything works exactly as planned!
@@ -36,6 +36,7 @@ It doesn't matter if you are 99% sure that everything should just work anyway (b
 It doesn't matter if the project is big or small.
 
 It's **always** exciting to see how the results of your work become alive!
+That's the moment when you feel yourself as a kid, and it's amazing.
 
 From the outside it looks like this:
 
@@ -44,7 +45,5 @@ From the outside it looks like this:
 {{< /figure >}}
 
 ---
-
-That's the moment when you feel yourself as a kid, and it's amazing.
 
 Keep making things and be excited about them becoming real! :smile:

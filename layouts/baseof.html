@@ -47,49 +47,54 @@
   </head>
   <body>
     {{ block "header" . }}
-      <nav class="navbar navbar-expand-md bg-light sticky-top border-bottom">
-        <section class="container col-md-6">
-          <span class="navbar-brand h1 mb-0">Alexander Sulim</span>
-          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvas" aria-controls="offcanvas" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvas">
-            <div class="offcanvas-header">
-              <h5 class="offcanvas-title" id="offcanvasLabel">Alexander Sulim</h5>
-              <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-            </div>
-            <div class="offcanvas-body">
-              <ul class="navbar-nav flex-grow-1">
-                {{ range site.Menus.main }}
-                  <li class="nav-item">
-                    {{ if $.IsMenuCurrent .Menu . }}
-                      <a class="nav-link active" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
-                    {{ else if $.HasMenuCurrent .Menu . }}
-                        <a class="nav-link active" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
-                    {{ else }}
-                      <a class="nav-link" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
-                    {{ end }}
-                  </li>
+      <header class="container">
+        <nav class="masthead">
+          <a class="masthead-brand" href="/">Alexander Sulim</a>
+          <ul class="nav nav-underline masthead-start">
+            {{ range site.Menus.primary }}
+              <li class="nav-item">
+                {{ if $.IsMenuCurrent .Menu . }}
+                <a class="nav-link active" aria-current="page" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
+                {{ else if $.HasMenuCurrent .Menu . }}
+                  <a class="nav-link active" aria-current="page" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
+                {{ else }}
+                  <a class="nav-link" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
                 {{ end }}
-              </ul>
-            </div>
-          </div>
-        </section>
-      </nav>
+              </li>
+            {{ end }}
+          </ul>
+          <ul class="nav nav-underline masthead-end">
+            {{ range site.Menus.secondary }}
+              <li class="nav-item">
+                {{ if $.IsMenuCurrent .Menu . }}
+                <a class="nav-link active" aria-current="page" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
+                {{ else if $.HasMenuCurrent .Menu . }}
+                  <a class="nav-link active" aria-current="page" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
+                {{ else }}
+                  <a class="nav-link" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
+                {{ end }}
+              </li>
+            {{ end }}
+          </ul>
+        </nav>
+      </header>
     {{ end }}
-    <main>
+    <main class="container">
       {{- block "main" . -}}{{- end -}}
     </main>
-    <footer>
+    <footer class="container">
       {{ block "footer" . }}
-        <section class="container text-muted text-center my-5">
-          <p><small>&copy;&nbsp;{{ now.Format "2006"}}, {{ .Site.Copyright }}</small></p>
+        <section class="row px-7 py-12">
+          <section class="md:col-6 md:offset-3 text-center">
+            <p>&copy;&nbsp;{{ now.Format "2006"}}, {{ .Site.Copyright }}</p>
+          </section>
+          <section class="md:col-3"></section>
         </section>
       {{ end }}
     </footer>
-    {{ $javascript := resources.Get "javascripts/bootstrap.js"
+    {{ $javascript := resources.Get "javascripts/bootstrap.bundle.js"
                       | minify
                       | resources.Fingerprint "sha512" -}}
-    <script defer src="{{ $javascript.RelPermalink }}" integrity="{{ $javascript.Data.Integrity }}"></script>
+    <script defer type="module" src="{{ $javascript.RelPermalink }}" integrity="{{ $javascript.Data.Integrity }}"></script>
   </body>
 </html>
