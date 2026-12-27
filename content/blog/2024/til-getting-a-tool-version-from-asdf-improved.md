@@ -1,5 +1,5 @@
 +++
-title = "Getting a tool version from asdf (improved)"
+title = "TIL: Getting a tool version from asdf (improved)"
 description = ""
 # cover = ""
 date = 2024-12-05
@@ -17,7 +17,7 @@ draft = false
 
 <!--more-->
 
-It's an improved version of [the previously mentioned solution]({{< relref "asdf-get-tool-version.md" >}}).
+It's an improved version of [the previously mentioned solution]({{< relref "til-getting-a-tool-version-from-asdf.md" >}}).
 
 Kudos to [_André Wendt_][1] who showed me how to replace _sed_ and _cut_ with
 [_awk_][2].

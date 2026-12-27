@@ -3,7 +3,7 @@ title = "Passwordless authentication: one step further"
 description = """\
   How to authenticate a user without keeping the email address in the database.\
   """
-cover = "passwordless-authentication.cover.png"
+cover = "passwordless-authentication-one-step-further.cover.png"
 date = 2016-11-16
 draft = false
 +++

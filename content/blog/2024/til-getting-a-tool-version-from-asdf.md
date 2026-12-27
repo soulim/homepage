@@ -1,5 +1,5 @@
 +++
-title = "Getting a tool version from asdf"
+title = "TIL: Getting a tool version from asdf"
 description = ""
 # cover = ""
 date = 2024-12-04
@@ -72,7 +72,7 @@ The final version of the one-liner looks like this:
 
 {{< /figure >}}
 
-**UPDATE:** There's [a way]({{< relref "asdf-get-tool-version-improved.md" >}}) to replace _sed_ and _cut_ with _awk_ to simplify the solution.
+**UPDATE:** There's [a way]({{< relref "til-getting-a-tool-version-from-asdf-improved.md" >}}) to replace _sed_ and _cut_ with _awk_ to simplify the solution.
 
 [1]: https://asdf-vm.com/
 [2]: https://www.gnu.org/software/sed/

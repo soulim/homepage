@@ -17,7 +17,7 @@ So it's about that mindset.
 <!--more-->
 
 {{< figure caption="Tim and I having fun with BBC micro:bit" >}}
-  {{< img src="microbit-hackers.jpg" alt="Tim and I having fun with BBC micro:bit" >}}
+  {{< img src="/blog/2021/assets/microbit-hackers.jpg" alt="Tim and I having fun with BBC micro:bit" >}}
 {{< /figure >}}
 
 As a software engineer, I know about patterns, frameworks, idiomatic code, and so on.

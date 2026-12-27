@@ -12,7 +12,7 @@ Because minitest allows expressing tests using plain Ruby, Ruby is the only nece
 
 {{< figure caption="Running minitest tests with Ruby." >}}
 
-  ```shell
+  ```console
   ruby -Ilib:test test/foo/test_foo_test.rb
   ```
 

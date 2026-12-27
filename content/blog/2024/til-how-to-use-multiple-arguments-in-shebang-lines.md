@@ -1,5 +1,5 @@
 +++
-title = "How to use multiple arguments in shebang lines"
+title = "TIL: How to use multiple arguments in shebang lines"
 description = ""
 # cover = ""
 date = 2024-10-24

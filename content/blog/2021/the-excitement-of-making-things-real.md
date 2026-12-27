@@ -3,7 +3,7 @@ title = "The excitement of making things real"
 description = """\
   After working as a software engineer for 20 years, it’s still exciting to see how the results of your work become alive and you still feel yourself as a kid at that moment :)\
   """
-cover = "excitement-of-making.cover.png"
+cover = "the-excitement-of-making-things-real.cover.png"
 date = 2021-05-07T12:38:33+02:00
 draft = false
 +++

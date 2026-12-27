@@ -18,7 +18,7 @@ That's how my son Tim and I discovered an amazing game - "Alba: a wildlife adven
 <!--more-->
 
 {{< figure caption="Tim plays Alba: a wildlife adventure" >}}
-  {{< img src="playing-alba.jpg" alt="Tim plays Alba: a wildlife adventure" >}}
+  {{< img src="/blog/2021/assets/playing-alba.jpg" alt="Tim plays Alba: a wildlife adventure" >}}
 {{< /figure >}}
 
 Tim loves animals and anything related to them.

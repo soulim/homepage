@@ -1,5 +1,5 @@
 +++
-title = "How to list Ruby gems in the bundle"
+title = "TIL: How to list Ruby gems in the bundle"
 description = ""
 # cover = ""
 date = 2024-10-22
@@ -32,7 +32,7 @@ Then due to a mistake that another command was marked for deprecation.
 After an attempt to "fix" the deprecation confusion, it was decided to keep both commands.
 
 {{< figure caption="A short competition story." >}}
-  {{< img src="screenshot.png" >}}
+  {{< img src="/blog/2024/assets/screenshot.png" >}}
 {{< /figure >}}
 
 Lesson: if two commands produce similar output, it would be confusing not just when you use these commands, but also when you maintain them as an author.

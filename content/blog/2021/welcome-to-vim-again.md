@@ -26,7 +26,7 @@ One of the first and classic challenges that many people (everyone?..) have to s
 As of today, this question on StackOverflow has 4252 upvotes and the answer is upvoted 5397 times!
 
 {{< figure caption="StackOverflow: How do I exit the Vim editor?" >}}
-  {{< img src="stackoverflow-how-to-exit-vim.png" alt="StackOverflow: How do I exit the Vim editor?" >}}
+  {{< img src="/blog/2021/assets/stackoverflow-how-to-exit-vim.png" alt="StackOverflow: How do I exit the Vim editor?" >}}
 {{< /figure >}}
 
 Does that mean Vim is hard to master? **Yes**, if you used any other editor before and try to apply the same approaches in Vim.

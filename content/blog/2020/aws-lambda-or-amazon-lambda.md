@@ -3,7 +3,7 @@ title = "AWS Lambda or Amazon Lambda?"
 description = """\
   A tool to automatically check correctness of AWS service names in prose.\
   """
-cover = "aws-or-amazon.cover.png"
+cover = "aws-lambda-or-amazon-lambda.cover.png"
 date = 2020-09-12
 draft = false
 +++
@@ -47,7 +47,7 @@ The phase of testing and polishing the substitution style revealed a fact, that 
 ## Results
 
 {{< figure caption="AWS Vale demo output" >}}
-  {{< img src="screenshot-aws-vale-demo-output.png" alt="Screenshot: AWS Vale demo output" >}}
+  {{< img src="/blog/2020/assets/screenshot-aws-vale-demo-output.png" alt="Screenshot: AWS Vale demo output" >}}
 {{< /figure >}}
 
 You can find [AWS style for Vale on GitHub][vale-aws].
@@ -61,11 +61,8 @@ If you use GitHub Actions, there is [an example][vale-aws-demo] of how AWS style
 [lambda]: https://aws.amazon.com/lambda/
 [dynamodb]: https://aws.amazon.com/dynamodb/
 [vale]: https://docs.errata.ai/vale/about
-[microsoft-style]: https://docs.microsoft.com/en-us/style-guide/welcome/
 [vale-substitution]: https://docs.errata.ai/vale/styles#substitution
 [aws-status]: https://status.aws.amazon.com/
-[list]: https://github.com/soulim/vale-aws/blob/f30baab722f0b059af4c77f0b606e0716f7d451f/bin/list
-[gen]: https://github.com/soulim/vale-aws/blob/f30baab722f0b059af4c77f0b606e0716f7d451f/bin/gen
 [auto-scaling]: https://aws.amazon.com/de/autoscaling/
 [vale-aws]: https://github.com/soulim/vale-aws
 [vale-aws-demo]: https://github.com/soulim/vale-aws-demo/pull/1/checks?check_run_id=1078148144

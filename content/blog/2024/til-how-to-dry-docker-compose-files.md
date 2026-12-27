@@ -1,5 +1,5 @@
 +++
-title = "How to DRY Docker Compose files"
+title = "TIL: How to DRY Docker Compose files"
 description = ""
 # cover = ""
 date = 2024-10-23

@@ -17,7 +17,7 @@ The story starts for me with a book.
 <!--more-->
 
 {{< figure caption="Book: And I was in a computer city" >}}
-  {{< img src="a-book-that-changed-my-life.jpg" alt="Book: And I was in a computer city" >}}
+  {{< img src="/blog/2021/assets/a-book-that-changed-my-life.jpg" alt="Book: And I was in a computer city" >}}
 {{< /figure >}}
 
 When I was about 9 years old, my parents bought me a book[^1] about a boy who got inside of a computer.
@@ -30,7 +30,7 @@ It was a comic!
 Every term there was a short story in a comic style.
 
 {{< figure caption="Book: Prof. Fortran's encyclopedia" >}}
-  {{< img src="fortran-encyclopedia.jpg" alt="Book: Prof. Fortran's encyclopedia" >}}
+  {{< img src="/blog/2021/assets/fortran-encyclopedia.jpg" alt="Book: Prof. Fortran's encyclopedia" >}}
 {{< /figure >}}
 
 The book became something special for me.
@@ -51,7 +51,7 @@ Every single day I truly enjoy being a software engineer who creates things, hel
 ## Hello Ruby
 
 Of course, these books that inspired me aren't published anymore.
-However if you know a kid who is looking for ways to explore the world of computers, I can highly recommend ["Hello Ruby"](https://www.helloruby.com/) created by amazing Linda Liukas.
+However, if you know a kid who is looking for ways to explore the world of computers, I can highly recommend ["Hello Ruby"](https://www.helloruby.com/) created by amazing Linda Liukas.
 Together with my son Tim we read two of them already, and that reminded me a lot of my childhood experience with the books that changed my life years ago.
 
 Have a wonderful day! :wink:
