@@ -10,15 +10,6 @@
     <meta name="referrer" content="always" />
     {{ partial "opengraph.html" . -}}
     {{ partial "twitter_card.html" . -}}
-    {{ with resources.Get "styles/bootstrap.css" }}
-      {{ if hugo.IsDevelopment }}
-        <link rel="stylesheet" href="{{ .RelPermalink }}" />
-      {{ else }}
-        {{ with . | minify | fingerprint "sha512" }}
-          <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" />
-        {{ end }}
-      {{ end }}
-    {{ end }}
     {{ with resources.Get "styles/main.css" | css.Build }}
       {{ range .Data.Artifacts }}
         {{ if eq .MediaType.MainType "font" }}

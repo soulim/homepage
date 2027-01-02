@@ -1,0 +1,21 @@
+/*
+  iA Writer Quattro
+  See also: https://github.com/iaolo/iA-Fonts/
+*/
+@font-face {
+  font-family: "iA Writer Quattro S Regular";
+  font-display: swap;
+  src: local("iA Writer Quattro S Regular"),
+       url("/fonts/iAWriterQuattroS-Regular.woff2") format("woff2");
+}
+
+/*
+  iA Writer Duo
+  See also: https://github.com/iaolo/iA-Fonts/
+*/
+@font-face {
+  font-family: "iA Writer Duo S Bold";
+  font-display: swap;
+  src: local("iA Writer Duo S Bold"),
+       url("/fonts/iAWriterDuoS-Bold.woff2") format("woff2");
+}
