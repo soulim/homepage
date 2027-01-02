@@ -8,20 +8,20 @@
     </section>
     <section class="md:col-6">
       <header class="pb-8">
-        <h1>Blog</h1>
+        <h1>Recent Writing</h1>
       </header>
       {{ with .Site.GetPage "/blog" }}
-      {{ range first 2 .Pages.ByDate.Reverse }}
-        <article>
-          <h3>
-            <a href="{{ .RelPermalink }}" title="Read '{{ .Title }}'" rel="bookmark">{{ .Title }}</a>
-          </h3>
-          <p>
-            <time class="fg-secondary">{{ .Date.Format "Jan 2, 2006" }}</time>
-          </p>
-          {{ .Summary }}
-        </article>
-      {{ end }}
+        {{ range first 2 .Pages.ByDate.Reverse }}
+          <article class="prose pb-9">
+            <h3>
+              <a href="{{ .RelPermalink }}" title="Read '{{ .Title }}'" rel="bookmark">{{ .Title }}</a>
+            </h3>
+            <p>
+              <time class="fg-secondary">{{ .Date.Format "Jan 2, 2006" }}</time>
+            </p>
+            {{ .Summary }}
+          </article>
+        {{ end }}
       {{ end }}
     </section>
   </section>
