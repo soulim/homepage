@@ -1,6 +1,6 @@
-<figure class="figure">
+<figure class="figure border gap-0">
   {{ .Inner | .Page.RenderString -}}
-  <figcaption class="figure-caption text-center">
+  <figcaption class="figure-caption p-4 fst-italic border-top">
     {{ (.Get "caption") }}
   </figcaption>
 </figure>
