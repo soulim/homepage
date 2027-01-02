@@ -33,20 +33,42 @@
         {{ end }}
       {{ end }}
     {{ end }}
-
-    {{ $image := resources.Get "images/apple-touch-icon.png"
-                 | resources.Fingerprint "sha512" -}}
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ $image.RelPermalink }}" integrity="{{ $image.Data.Integrity }}">
-    {{ $image := resources.Get "images/favicon-32x32.png"
-                 | resources.Fingerprint "sha512" -}}
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ $image.RelPermalink }}" integrity="{{ $image.Data.Integrity }}">
-    {{ $image := resources.Get "images/favicon-16x16.png"
-                 | resources.Fingerprint "sha512" -}}
-    <link rel="icon" type="image/png" sizes="16x16" href="{{ $image.RelPermalink }}" integrity="{{ $image.Data.Integrity }}">
-    {{ $webmanifest := resources.Get "site.webmanifest"
-                       | resources.ExecuteAsTemplate "site.webmanifest" .
-                       | resources.Fingerprint "sha512" -}}
-    <link rel="manifest" href="{{ $webmanifest.RelPermalink }}" integrity="{{ $webmanifest.Data.Integrity }}">
+    {{ with resources.Get "images/apple-touch-icon.png" }}
+      {{ if hugo.IsDevelopment }}
+        <link rel="apple-touch-icon" sizes="180x180" href="{{ .RelPermalink }}">
+      {{ else }}
+        {{ with . | minify | fingerprint "sha512" }}
+          <link rel="apple-touch-icon" sizes="180x180" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+        {{ end }}
+      {{ end }}
+    {{ end }}
+    {{ with resources.Get "images/favicon-32x32.png" }}
+      {{ if hugo.IsDevelopment }}
+        <link rel="icon" type="image/png" sizes="32x32" href="{{ .RelPermalink }}">
+      {{ else }}
+        {{ with . | minify | fingerprint "sha512" }}
+          <link rel="icon" type="image/png" sizes="32x32" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+        {{ end }}
+      {{ end }}
+    {{ end }}
+    {{ with resources.Get "images/favicon-16x16.png" }}
+      {{ if hugo.IsDevelopment }}
+        <link rel="icon" type="image/png" sizes="16x16" href="{{ .RelPermalink }}">
+      {{ else }}
+        {{ with . | minify | fingerprint "sha512" }}
+          <link rel="icon" type="image/png" sizes="16x16" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+        {{ end }}
+      {{ end }}
+    {{ end }}
+    {{ with resources.Get "site.webmanifest" | resources.ExecuteAsTemplate "site.webmanifest" . }}
+      {{ if hugo.IsDevelopment }}
+        <link rel="manifest" href="{{ .RelPermalink }}">
+      {{ else }}
+        {{ with . | fingerprint "sha512" }}
+          <link rel="manifest" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+        {{ end }}
+      {{ end }}
+    {{ end }}
     <link rel="alternate" type="application/rss+xml" href="{{ "/blog/index.xml" | absURL }}" title="{{ $.Site.Title }}" />
     <link rel="canonical" href="{{ .Permalink }}">
   </head>
