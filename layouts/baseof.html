@@ -28,7 +28,7 @@
       {{ if hugo.IsDevelopment }}
         <link rel="apple-touch-icon" sizes="180x180" href="{{ .RelPermalink }}">
       {{ else }}
-        {{ with . | minify | fingerprint "sha512" }}
+        {{ with . | fingerprint "sha512" }}
           <link rel="apple-touch-icon" sizes="180x180" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
         {{ end }}
       {{ end }}
@@ -37,7 +37,7 @@
       {{ if hugo.IsDevelopment }}
         <link rel="icon" type="image/png" sizes="32x32" href="{{ .RelPermalink }}">
       {{ else }}
-        {{ with . | minify | fingerprint "sha512" }}
+        {{ with . | fingerprint "sha512" }}
           <link rel="icon" type="image/png" sizes="32x32" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
         {{ end }}
       {{ end }}
@@ -46,7 +46,7 @@
       {{ if hugo.IsDevelopment }}
         <link rel="icon" type="image/png" sizes="16x16" href="{{ .RelPermalink }}">
       {{ else }}
-        {{ with . | minify | fingerprint "sha512" }}
+        {{ with . | fingerprint "sha512" }}
           <link rel="icon" type="image/png" sizes="16x16" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
         {{ end }}
       {{ end }}
