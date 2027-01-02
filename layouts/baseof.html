@@ -19,7 +19,12 @@
         {{ end }}
       {{ end }}
     {{ end }}
-    {{ with resources.Get "styles/main.css" }}
+    {{ with resources.Get "styles/main.css" | css.Build }}
+      {{ range .Data.Artifacts }}
+        {{ if eq .MediaType.MainType "font" }}
+          <link rel="preload" href="{{ .RelPermalink }}" as="font" type="{{ .MediaType.Type }}" crossorigin>
+        {{ end }}
+      {{ end }}
       {{ if hugo.IsDevelopment }}
         <link rel="stylesheet" href="{{ .RelPermalink }}" />
       {{ else }}

@@ -1,12 +1,50 @@
+/*
+  iA Writer Quattro
+  See also: https://github.com/iaolo/iA-Fonts/
+*/
+@font-face {
+  font-family: "iA Writer Quattro S Regular";
+  font-display: swap;
+  src: local("iA Writer Quattro S Regular"),
+       url("/fonts/iAWriterQuattroS-Regular.woff2") format("woff2");
+}
+
+/*
+  iA Writer Duo
+  See also: https://github.com/iaolo/iA-Fonts/
+*/
+@font-face {
+  font-family: "iA Writer Duo S Bold";
+  font-display: swap;
+  src: local("iA Writer Duo S Bold"),
+       url("/fonts/iAWriterDuoS-Bold.woff2") format("woff2");
+}
+
+:root {
+  --bs-heading-font-family: system-ui, serif;
+}
+
+body {
+  font-family: "iA Writer Quattro S Regular", var(--bs-body-font-family);
+}
+
+h6, .h6,
+h5, .h5,
+h4, .h4,
+h3, .h3,
+h2, .h2,
+h1, .h1 {
+  font-family: "iA Writer Duo S Bold", var(--bs-heading-font-family);
+}
+
 .highlight pre {
   padding: 1.25rem 1.75rem;
   border-radius: var(--bs-border-radius) !important;
 }
 
-/* Focus ring in the theme colour, at 3:1 or better on light and dark backgrounds */
-:root {
-  --bs-primary-focus-ring: color-mix(in oklab, oklch(48% 0.13 175), white 25%);
-}
+/*
+  Main header
+*/
 
 /* Two equal outer columns keep the name in the true centre, however uneven the two lists are */
 .masthead {
