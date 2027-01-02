@@ -3,7 +3,6 @@ copyright = "Alexander Sulim"
 locale = "en-US"
 title = "Alexander Sulim"
 enableEmoji = true
-# ignoreErrors = ["error-remote-getjson"]     # Ignore error in offline mode
 
 [sitemap]
 priority = 0.5
@@ -19,11 +18,11 @@ title = "about"
 name = "About"
 pageRef = "/about"
 weight = 20
-[[menus.secondary]]
+[[menus.primary]]
 title = "now"
 name = "Now"
 pageRef = "/now"
-weight = 10
+weight = 30
 
 [privacy]
 [privacy.x]

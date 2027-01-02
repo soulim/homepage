@@ -75,34 +75,33 @@
   <body>
     {{ block "header" . }}
       <header class="container">
-        <nav class="masthead">
-          <a class="masthead-brand" href="/">Alexander Sulim</a>
-          <ul class="nav nav-underline masthead-start">
-            {{ range site.Menus.primary }}
-              <li class="nav-item">
-                {{ if $.IsMenuCurrent .Menu . }}
-                <a class="nav-link active" aria-current="page" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
-                {{ else if $.HasMenuCurrent .Menu . }}
-                  <a class="nav-link active" aria-current="page" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
-                {{ else }}
-                  <a class="nav-link" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
-                {{ end }}
-              </li>
-            {{ end }}
-          </ul>
-          <ul class="nav nav-underline masthead-end">
-            {{ range site.Menus.secondary }}
-              <li class="nav-item">
-                {{ if $.IsMenuCurrent .Menu . }}
-                <a class="nav-link active" aria-current="page" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
-                {{ else if $.HasMenuCurrent .Menu . }}
-                  <a class="nav-link active" aria-current="page" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
-                {{ else }}
-                  <a class="nav-link" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
-                {{ end }}
-              </li>
-            {{ end }}
-          </ul>
+        <nav class="navbar md:navbar-expand py-6 border-bottom">
+          <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="/">{{ .Site.Title }}</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+              <div class="drawer-header">
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+              </div>
+              <div class="drawer-body">
+                <ul class="nav navbar-nav me-auto mb-2 md:mb-0">
+                  {{ range site.Menus.primary }}
+                    <li class="nav-item">
+                      {{ if $.IsMenuCurrent .Menu . }}
+                      <a class="nav-link active" aria-current="page" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
+                      {{ else if $.HasMenuCurrent .Menu . }}
+                        <a class="nav-link active" aria-current="page" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
+                      {{ else }}
+                        <a class="nav-link" href="{{ .URL | relURL }}" title="Visit '{{ .Title }}'">{{ .Name }}</a>
+                      {{ end }}
+                    </li>
+                  {{ end }}
+                </ul>
+              </div>
+            </dialog>
+          </div>
         </nav>
       </header>
     {{ end }}
